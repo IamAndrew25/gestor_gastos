@@ -9,3 +9,9 @@ Bienvenido a mi proyecto!!
 2. Ejecutar: python main.py
 
 
+## Configuración
+Crea un archivo .env con estos datos:
+DB_HOST=localhost
+DB_NAME=gastos_db
+DB_USER=postgres
+DB_PASSWORD=tu_contraseña
