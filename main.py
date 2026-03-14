@@ -1,4 +1,5 @@
 from  controllers.gasto_controller import *
+from reports.exporter import exportar_csv
 from models.gasto import Gasto
 from  datetime import datetime
 
@@ -11,7 +12,8 @@ while True:
                          3. Filtrar por categoría \n
                          4. Eliminar gasto \n
                          5. Sumar total por categorias \n
-                         6. Salir \n
+                         6. Exportar los gastos acumulados en un archivo csv \
+                         7. Salir \n
                          Elige una opción: """))
 
 
@@ -52,6 +54,11 @@ while True:
             print(f"{i[0]}: {i[1]}")
 
     elif variable == 6:
+        rep = exportar_csv()
+        print(f"Gastos exportados a gastos.csv")
+
+
+    elif variable == 7:
         print(f"Salida")
         break       
         
