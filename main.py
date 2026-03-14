@@ -1,4 +1,4 @@
-from  controllers.gasto_controller import guardar_gasto, obtener_todos, filtrar_por_categoria, eliminar_gasto
+from  controllers.gasto_controller import *
 from models.gasto import Gasto
 from  datetime import datetime
 
@@ -10,7 +10,8 @@ while True:
                          2. Ver todos los gastos \n
                          3. Filtrar por categoría \n
                          4. Eliminar gasto \n
-                         5. Salir \n
+                         5. Sumar total por categorias \n
+                         6. Salir \n
                          Elige una opción: """))
 
 
@@ -46,6 +47,11 @@ while True:
             print(f"Ingresaste mal el producto a eliminar..")    
 
     elif variable == 5:
+        resp = total_por_categoria()
+        for i in resp:
+            print(f"{i[0]}: {i[1]}")
+
+    elif variable == 6:
         print(f"Salida")
         break       
         

@@ -34,4 +34,13 @@ def filtrar_por_categoria(categoria):
     cn.close()
     return resultado
 
+
+def total_por_categoria():
+    cnn = get_connection()
+    cursor = cnn.cursor()
+    cursor.execute("SELECT categoria, SUM(monto) FROM gastos GROUP BY categoria")
+    result = cursor.fetchall()
+    cnn.close()
+    return result
+
     
